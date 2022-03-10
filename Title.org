@@ -4,4 +4,4 @@
 |--|--|
 |body|body|
 
-[[Home][link]]
+[[./Home][link]]
