@@ -4,4 +4,4 @@
 |--|--|
 |body|body|
 
-[[.//wiki/Home.org][link]]
+[[wiki/Home][link]]
