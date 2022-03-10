@@ -3,4 +3,4 @@
 * Testing
 
 * next
-[[Link][./test/test]]
+[[./Home][Home linkk]]
